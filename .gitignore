@@ -1,0 +1,6 @@
+node_modules
+dist
+.DS_Store
+.vite
+*.log
+llm-class-v1.zip

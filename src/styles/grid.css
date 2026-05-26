@@ -1,0 +1,60 @@
+.grid-wrap {
+  position: relative;
+  min-height: 100vh;
+  padding: clamp(20px, 2.5vw, 36px);
+  display: grid;
+  grid-template-rows: auto auto auto;
+  gap: 16px;
+  z-index: var(--z-grid);
+  background:
+    radial-gradient(1200px 600px at 15% -10%, rgba(255, 184, 0, 0.08), transparent 60%),
+    radial-gradient(900px 500px at 110% 110%, rgba(91, 140, 255, 0.07), transparent 60%),
+    var(--bg);
+}
+
+.grid-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.grid-title {
+  font-size: clamp(20px, 1.8vw, 30px);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.grid-title__accent {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.grid-sub {
+  font-size: 12px;
+  color: var(--text-dim);
+  letter-spacing: 0.02em;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-rows: repeat(5, minmax(0, 1fr));
+  gap: var(--gap-grid);
+  perspective: 1500px;
+}
+
+.grid-footer {
+  display: flex;
+  justify-content: space-between;
+  color: var(--text-faint);
+  font-size: 11px;
+  letter-spacing: 0.02em;
+}
+
+/* ─── 풀스크린 모드에서 그리드 숨기기 ─── */
+body.is-fullscreen .grid-wrap {
+  pointer-events: none;
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" width="800" height="240">
+  <rect width="800" height="240" fill="#14141c" rx="8"/>
+  <text x="40" y="40" fill="#8a8a98" font-family="system-ui,sans-serif" font-size="14">tiktokenizer fallback · "안녕하세요 반갑습니다"</text>
+  <text x="40" y="100" fill="#f5f5f7" font-family="system-ui,sans-serif" font-size="28" font-weight="700">안녕하세요 반갑습니다</text>
+  <g transform="translate(40 130)" font-family="monospace" font-size="16" font-weight="700">
+    <rect width="42" height="36" rx="4" fill="rgba(255,91,156,0.32)"/>
+    <text x="21" y="24" text-anchor="middle" fill="#ffc8df">안</text>
+    <rect x="48" width="42" height="36" rx="4" fill="rgba(93,255,176,0.32)"/>
+    <text x="69" y="24" text-anchor="middle" fill="#b8ffd9">녕</text>
+    <rect x="96" width="42" height="36" rx="4" fill="rgba(255,184,0,0.32)"/>
+    <text x="117" y="24" text-anchor="middle" fill="#ffe79a">하</text>
+    <rect x="144" width="42" height="36" rx="4" fill="rgba(91,140,255,0.32)"/>
+    <text x="165" y="24" text-anchor="middle" fill="#c8d8ff">세</text>
+    <rect x="192" width="42" height="36" rx="4" fill="rgba(255,184,0,0.18)"/>
+    <text x="213" y="24" text-anchor="middle" fill="#f6d97a">요</text>
+    <rect x="252" width="48" height="36" rx="4" fill="rgba(255,91,156,0.32)"/>
+    <text x="276" y="24" text-anchor="middle" fill="#ffc8df">·반</text>
+    <rect x="306" width="42" height="36" rx="4" fill="rgba(93,255,176,0.32)"/>
+    <text x="327" y="24" text-anchor="middle" fill="#b8ffd9">갑</text>
+    <rect x="354" width="42" height="36" rx="4" fill="rgba(255,184,0,0.32)"/>
+    <text x="375" y="24" text-anchor="middle" fill="#ffe79a">습</text>
+    <rect x="402" width="42" height="36" rx="4" fill="rgba(91,140,255,0.32)"/>
+    <text x="423" y="24" text-anchor="middle" fill="#c8d8ff">니</text>
+    <rect x="450" width="42" height="36" rx="4" fill="rgba(255,184,0,0.18)"/>
+    <text x="471" y="24" text-anchor="middle" fill="#f6d97a">다</text>
+  </g>
+  <text x="40" y="220" fill="#5a5a68" font-family="monospace" font-size="12">tokens: 10  ·  같은 길이 영어보다 3~4배. 한국어가 비싸지는 이유.</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="800" height="220">
+  <rect width="800" height="220" fill="#14141c" rx="8"/>
+  <text x="40" y="40" fill="#8a8a98" font-family="system-ui,sans-serif" font-size="14">tiktokenizer fallback · "strawberry"</text>
+  <text x="40" y="100" fill="#f5f5f7" font-family="system-ui,sans-serif" font-size="28" font-weight="700">strawberry</text>
+  <g transform="translate(40 130)" font-family="monospace" font-size="20" font-weight="700">
+    <rect width="100" height="44" rx="6" fill="rgba(255,184,0,0.32)"/>
+    <text x="50" y="30" text-anchor="middle" fill="#ffe79a">straw</text>
+    <rect x="110" width="110" height="44" rx="6" fill="rgba(91,140,255,0.32)"/>
+    <text x="165" y="30" text-anchor="middle" fill="#c8d8ff">berry</text>
+  </g>
+  <text x="40" y="200" fill="#ff5b9c" font-family="monospace" font-size="14">→ 'r' 글자는 모델 입장에서 안 보임. "r 몇 개?"에 자주 틀리는 이유.</text>
+</svg>

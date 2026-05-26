@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="800" height="200">
+  <rect width="800" height="200" fill="#14141c" rx="8"/>
+  <text x="40" y="40" fill="#8a8a98" font-family="system-ui,sans-serif" font-size="14">tiktokenizer fallback · "Hello world"</text>
+  <text x="40" y="100" fill="#f5f5f7" font-family="system-ui,sans-serif" font-size="28" font-weight="700">Hello world</text>
+  <g transform="translate(40 130)">
+    <rect width="80" height="40" rx="6" fill="rgba(255,184,0,0.32)"/>
+    <text x="40" y="26" text-anchor="middle" fill="#ffe79a" font-family="monospace" font-size="18" font-weight="700">Hello</text>
+    <rect x="90" width="80" height="40" rx="6" fill="rgba(91,140,255,0.32)"/>
+    <text x="130" y="26" text-anchor="middle" fill="#c8d8ff" font-family="monospace" font-size="18" font-weight="700">·world</text>
+  </g>
+  <text x="40" y="190" fill="#5a5a68" font-family="monospace" font-size="12">tokens: [9906, 1917]  ·  count: 2</text>
+</svg>

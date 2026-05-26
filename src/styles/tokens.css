@@ -1,0 +1,65 @@
+/* Pretendard Variable self-host */
+@font-face {
+  font-family: "Pretendard Variable";
+  font-weight: 45 920;
+  font-style: normal;
+  font-display: swap;
+  src: url("/fonts/PretendardVariable.woff2") format("woff2-variations");
+}
+
+:root {
+  /* ──────────────────────────── 색 (white theme) ─────────────────────────── */
+  --bg: #fafaf7;
+  --bg-2: #f1f1ec;
+  --surface: #ffffff;
+  --surface-hover: #fbf6e8;
+  --surface-active: #f3eedd;
+  --border: rgba(0, 0, 0, 0.08);
+  --border-strong: rgba(0, 0, 0, 0.18);
+
+  --text: #1a1a1d;
+  --text-dim: #4a4a55;
+  --text-faint: #8a8a95;
+
+  --accent: #f5a300; /* 매스플랫 노랑 — 화이트 배경에서 시인성 위해 살짝 진하게 */
+  --accent-soft: rgba(245, 163, 0, 0.16);
+  --accent-2: #2563eb; /* 강조 블루 */
+  --accent-3: #ec4899; /* 강조 핑크 */
+  --accent-4: #059669; /* 강조 그린 */
+  --danger: #dc2626;
+
+  --signature-glow: 0 18px 60px rgba(245, 163, 0, 0.28),
+    0 0 0 1px rgba(245, 163, 0, 0.35) inset;
+
+  /* ──────────────────────────── 간격 ─────────────────────────── */
+  --gap-grid: 14px;
+  --pad-card: 18px;
+  --pad-fullscreen: clamp(24px, 3vw, 56px);
+
+  /* ──────────────────────────── 폰트 크기 ─────────────────────────── */
+  --fs-card-meta: 11px;
+  --fs-card-title: clamp(18px, 1.55vw, 24px);
+  --fs-card-sub: clamp(12px, 0.95vw, 14px);
+
+  --fs-fullscreen-title: clamp(40px, 5.4vw, 88px);
+  --fs-fullscreen-sub: clamp(18px, 1.6vw, 28px);
+  --fs-fullscreen-body: clamp(15px, 1.05vw, 19px);
+
+  /* ──────────────────────────── 모션 ─────────────────────────── */
+  --motion-flip: 0.8s;
+  --motion-hover: 0.4s;
+  --motion-enter: 0.8s;
+
+  /* ──────────────────────────── 레이어 ─────────────────────────── */
+  --z-grid: 1;
+  --z-fullscreen: 10;
+  --z-overlay: 20;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-flip: 0.25s;
+    --motion-hover: 0.2s;
+    --motion-enter: 0.3s;
+  }
+}
